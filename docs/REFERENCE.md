@@ -29,7 +29,7 @@ To keep the reported numbers honest, nothing is tuned on the questions it is sco
 * **Order to reproduce:** `python scripts/tune.py` (dev) → `python eval/run_benchmark.py --split test` →
   `python scripts/make_docs.py`.
 * **Caveat on split variance.** With 72 / 108 questions, a split can land unevenly by chance. On the current
-  *simulated* run, this split's dev half came out harder than its test half for every system: always-large is
+  **SIMULATED** run, this split's dev half came out harder than its test half for every system: always-large is
   63.9% on dev against 67.6% on test, and untuned NeuroRoute 73.6% against 94.4%. That gap is more extreme than
   99.5% of 200 alternative seeds. The split was not re-drawn after seeing that, because choosing a test set by its
   results is the overfitting this protocol prevents. It is a property of the simulator's draws; live models will

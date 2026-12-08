@@ -2,6 +2,9 @@
 
 Read this first when picking the project up in a new session.
 
+Every result figure in this log (accuracy, cost, latency, rates) comes from mock-mode runs and is **SIMULATED**
+(`LLM_PROVIDER=mock`), unless a step says it was a live run; none has been yet.
+
 ## Step 60 (2026-12-08): DEMO_MODE=1 and an offline-proof health check
 
 * `DEMO_MODE=1` (default off): the six demo questions fall back to their recorded runs when the network or the API

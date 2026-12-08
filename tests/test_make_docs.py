@@ -280,3 +280,19 @@ def test_demo_script_is_generated_and_judge_answers_are_short():
     for v in (f"{nr['misroute_rate']:.1%}", f"{nr['human_review_rate']:.1%}", f"{nr['router_overhead_cost_pct']:.1f}%",
               f"{tuned['dev_metrics']['accuracy']:.1%}"):
         assert v in text, v
+
+
+def test_readme_ablation_neuroroute_row_matches_final_summary():
+    """The ablation table's full-system row states results/final_summary.csv's numbers (latency included), so the
+    README never shows two different values for the same metric."""
+    import re as _re
+
+    from config import ROOT
+    from scripts.make_docs import pct, read_final, secs, usd
+
+    nr = read_final().loc["neuroroute"]
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    row = _re.search(r"^\| \*\*NeuroRoute\*\* \| nothing \|.*$", text, _re.M).group(0)
+    for v in (pct(nr["accuracy"], 1), usd(nr["avg_cost_usd"] * 1000), secs(nr["avg_latency_ms"]),
+              pct(nr["escalation_rate"]), pct(nr["misroute_rate"], 1)):
+        assert f"| {v} |" in row, (v, row)

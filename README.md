@@ -144,7 +144,7 @@ The same router with one stage switched off, on the same questions (`results/sum
 <!-- ablation:start -->
 | Variant | Removed | Accuracy | Δ accuracy | High-risk | Cost / 1k | Avg latency | Escalation | Misroute |
 |---|---|---|---|---|---|---|---|---|
-| **NeuroRoute** | nothing | 96.3% | — | 92% | $1.33 | 1.36 s | 44% | 2.8% |
+| **NeuroRoute** | nothing | 96.3% | — | 92% | $1.33 | 1.35 s | 44% | 2.8% |
 | NeuroRoute, no confidence check | confidence check | 83.3% | -13.0 pts | 83% | $0.725 | 0.90 s | 0% | 20.8% |
 | NeuroRoute, no escalation | escalation | 82.4% | -13.9 pts | 81% | $0.853 | 0.95 s | 0% | 20.8% |
 | NeuroRoute, no risk estimator | risk estimator | 94.4% | -1.9 pts | 86% | $0.175 | 0.77 s | 56% | 5.6% |
@@ -157,7 +157,7 @@ checks of RAG answers: [docs/claims.md](docs/claims.md). The learned router and 
 
 ## What is simulated and what is real
 
-**Every accuracy, cost and model-latency number above is SIMULATED** (`LLM_PROVIDER=mock`). Mock mode replaces only
+**Every accuracy, cost and model-latency number in this README is SIMULATED** (`LLM_PROVIDER=mock`). Mock mode replaces only
 the model calls; the router itself runs for real.
 
 | Real in every mode | Simulated in mock mode |

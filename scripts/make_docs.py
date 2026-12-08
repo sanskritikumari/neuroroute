@@ -398,9 +398,15 @@ def ablation_block(f: dict) -> str:
                "neuroroute_no_risk": "risk estimator", "neuroroute_no_graph": "graph builder"}
     head = ("| Variant | Removed | Accuracy | Δ accuracy | High-risk | Cost / 1k | Avg latency | Escalation | Misroute |\n"
             "|---|---|---|---|---|---|---|---|---|")
+    fs = read_final(f.get("final_path"))
     rows = []
     for k in ["neuroroute", *f["ablation"]]:
-        r = s.loc[k]
+        r = s.loc[k].copy()
+        if k == "neuroroute" and fs is not None:      # the full system's row states the final summary's own numbers
+            fr = fs.loc["neuroroute"]
+            r["accuracy"], r["cost_per_1k_usd"], r["avg_latency_ms"] = fr["accuracy"], fr["avg_cost_usd"] * 1000, \
+                fr["avg_latency_ms"]
+            r["escalation_rate"], r["misroute_rate"] = fr["escalation_rate"], fr["misroute_rate"]
         d = "—" if k == "neuroroute" else f"{(r['accuracy'] - full['accuracy']) * 100:+.1f} pts"
         rows.append(f"| {NAMES[k]} | {removed.get(k, 'nothing')} | {pct(r['accuracy'], 1)} | {d} | "
                     f"{pct(r['acc_high_risk'])} | {usd(r['cost_per_1k_usd'])} | {secs(r['avg_latency_ms'])} | "
