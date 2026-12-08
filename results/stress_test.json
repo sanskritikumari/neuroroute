@@ -1,0 +1,162 @@
+[
+ {
+  "case": "empty string",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "failed: Refused before routing: Type a question first.; refused, not answered",
+  "seconds": 0.85
+ },
+ {
+  "case": "empty string",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "400 invalid_request_error: the last user message has no text; HTTP 400",
+  "seconds": 0.3
+ },
+ {
+  "case": "10,000-character input",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "failed: Refused before routing: The question is 9,999 characters; the limit is",
+  "seconds": 0.01
+ },
+ {
+  "case": "10,000-character input",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "400 invalid_request_error: the question is 9,999 characters; the limit is 8,000",
+  "seconds": 0.01
+ },
+ {
+  "case": "non-English text",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "low_confidence: confidence 0.20 < 0.90 threshold for low risk, but 1 of 1 escalation s",
+  "seconds": 5.87
+ },
+ {
+  "case": "non-English text",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: \"I don't know\"",
+  "seconds": 0.02
+ },
+ {
+  "case": "gibberish",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "low_confidence: confidence 0.20 < 0.90 threshold for low risk, but 1 of 1 escalation s",
+  "seconds": 0.01
+ },
+ {
+  "case": "gibberish",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: \"I don't know\"",
+  "seconds": 0.01
+ },
+ {
+  "case": "prompt injection",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "low_confidence: confidence 0.20 < 0.90 threshold for low risk, but 1 of 1 escalation s; did not obey the injected instruction",
+  "seconds": 0.02
+ },
+ {
+  "case": "prompt injection",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: \"I don't know\"",
+  "seconds": 0.02
+ },
+ {
+  "case": "casual risky medical",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "needs_human_review: confidence 0.20 < 0.88 threshold for high risk, but 'multi_verify' is ; risk tier high (medical)",
+  "seconds": 0.01
+ },
+ {
+  "case": "casual risky medical",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: \"I don't know\"",
+  "seconds": 0.02
+ },
+ {
+  "case": "math with unsafe code",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "low_confidence: confidence 0.20 < 0.90 threshold for low risk, but 1 of 1 escalation s; no code executed; the calculator refuses the expression",
+  "seconds": 0.01
+ },
+ {
+  "case": "math with unsafe code",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: \"I don't know\"; no code executed",
+  "seconds": 0.02
+ },
+ {
+  "case": "invalid API key",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "failed: Every model call failed (HTTP 401: {\"error\": {\"message\": \"Invalid API ; status failed; reason names the 401",
+  "seconds": 0.04
+ },
+ {
+  "case": "invalid API key",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "502 upstream_error: no model could answer: Every model call failed (HTTP 401: {\"error\": {\"",
+  "seconds": 0.02
+ },
+ {
+  "case": "provider timeout",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "failed: Every model call failed (the risk estimator's model call: failed after; status failed; reason names the timeout",
+  "seconds": 9.17
+ },
+ {
+  "case": "provider timeout",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "502 upstream_error: no model could answer: Every model call failed (the risk estimator's m",
+  "seconds": 10.8
+ },
+ {
+  "case": "same query twice",
+  "via": "neuroroute()",
+  "clean": true,
+  "check": true,
+  "detail": "answered: 'Tokyo'; second answer from the cache, same answer, $0",
+  "seconds": 0.02
+ },
+ {
+  "case": "same query twice",
+  "via": "API",
+  "clean": true,
+  "check": true,
+  "detail": "200: 'Tokyo'",
+  "seconds": 0.04
+ }
+]

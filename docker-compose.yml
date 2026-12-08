@@ -1,0 +1,53 @@
+# NeuroRoute in mock mode: no API keys, no model calls, every number SIMULATED.
+#
+#   docker compose up --build
+#   API:        http://localhost:8000   (POST /v1/chat/completions, GET /health, GET /metrics)
+#   Dashboard:  http://localhost:8501
+#
+#   curl localhost:8000/v1/chat/completions -H 'content-type: application/json' \
+#        -d '{"model": "neuroroute", "messages": [{"role": "user", "content": "What is the capital of Kenya?"}]}'
+#
+# Both services share the run log (volume nr-logs), so queries sent to the API show up in the dashboard's Logs tab.
+# Ports are published on 127.0.0.1 only: the API has no authentication. Change to "8000:8000" to expose it.
+# Live mode: LLM_PROVIDER=live GROQ_API_KEY=... GEMINI_API_KEY=... docker compose up (keys from your shell or .env).
+
+x-neuroroute: &neuroroute
+  build: .
+  image: neuroroute:latest
+  restart: unless-stopped
+  environment:
+    LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+    GROQ_API_KEY: ${GROQ_API_KEY:-}
+    GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    RUNS_LOG: /app/logs/runs.jsonl
+  volumes:
+    - nr-logs:/app/logs
+
+services:
+  api:
+    <<: *neuroroute
+    command: ["python", "-m", "uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+  dashboard:
+    <<: *neuroroute
+    command: ["python", "-m", "streamlit", "run", "app.py", "--server.address", "0.0.0.0", "--server.port", "8501",
+              "--server.headless", "true", "--browser.gatherUsageStats", "false"]
+    ports:
+      - "127.0.0.1:8501:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+volumes:
+  nr-logs:

@@ -1,0 +1,30 @@
+{
+ "answers": 216,
+ "bad": 108,
+ "good": 108,
+ "claim_level": {
+  "detected": 0.852,
+  "false_alarms": 0.0,
+  "detected_wrong_number": 1.0,
+  "detected_borrowed_fact": 0.719,
+  "wrong_numbers_marked_contradicted": 1.0
+ },
+ "grounding": {
+  "below 0.6": {
+   "detected": 0.0,
+   "false_alarms": 0.0
+  },
+  "below 0.7": {
+   "detected": 0.0,
+   "false_alarms": 0.0
+  },
+  "below 0.8": {
+   "detected": 0.102,
+   "false_alarms": 0.046
+  },
+  "below 0.9": {
+   "detected": 0.722,
+   "false_alarms": 0.13
+  }
+ }
+}

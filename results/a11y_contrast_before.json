@@ -1,0 +1,1593 @@
+{
+ "pairs": [
+  {
+   "fg": "#F1E7D4",
+   "bg": "#F1E7D4",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 1.0,
+   "need": 4.5,
+   "count": 5,
+   "examples": [
+    "threshold 0.88",
+    "threshold 0.90"
+   ],
+   "where": [
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#DFA651",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 1.34,
+   "need": 4.5,
+   "count": 13,
+   "examples": [
+    "25",
+    "$0.0002",
+    "5.00"
+   ],
+   "where": [
+    "stSliderThumbValue"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#A3A8B8",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 1.47,
+   "need": 4.5,
+   "count": 16,
+   "examples": [
+    "$0.002",
+    "5.00",
+    "$0.0002"
+   ],
+   "where": [
+    "stSliderThumbValue"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0@0.40",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 2.78,
+   "need": 4.5,
+   "count": 16,
+   "examples": [
+    "Max cost per query ($)",
+    "Max latency per query (s)"
+   ],
+   "where": [
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0@0.85",
+   "bg": "#9A461F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 3.31,
+   "need": 4.5,
+   "count": 1,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#3DD56D@0.60",
+   "bg": "#241D39",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 3.82,
+   "need": 4.5,
+   "count": 6,
+   "examples": [
+    "summary.csv",
+    "results",
+    "python scripts/projection.py"
+   ],
+   "where": [
+    "stCaptionContainer"
+   ],
+   "states": [
+    "benchmark",
+    "logs"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#847571",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 3.88,
+   "need": 4.5,
+   "count": 16,
+   "examples": [
+    "Tool check",
+    "not used",
+    "Consistency"
+   ],
+   "where": [
+    "nr-sig-name",
+    "nr-sig-val"
+   ],
+   "states": [
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#9A461F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 3.98,
+   "need": 4.5,
+   "count": 11,
+   "examples": [
+    "small → RAG + medium",
+    "escalated",
+    "below the 0.90 threshold"
+   ],
+   "where": [
+    "nr-badge.nr-st-escalated",
+    "nr-banner-path",
+    "nr-banner.nr-st-escalated",
+    "nr-why"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#9A461F",
+   "size": "large",
+   "disabled": false,
+   "ratio": 3.98,
+   "need": 3.0,
+   "count": 2,
+   "examples": [
+    "ESCALATED banner",
+    "Body text in the banner."
+   ],
+   "where": [
+    "nr-banner-body",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0@0.60",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 4.3,
+   "need": 4.5,
+   "count": 61,
+   "examples": [
+    "5/7",
+    "Recorded demo answers (mock):",
+    "· newest 2 min ago"
+   ],
+   "where": [
+    "stCaptionContainer"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#AC9A86@0.85",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 4.41,
+   "need": 4.5,
+   "count": 1,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0@0.60",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 4.62,
+   "need": 4.5,
+   "count": 36,
+   "examples": [
+    "Limit 200MB per file",
+    "• PNG, JPG, JPEG, WEBP, BMP, TIF, TIFF",
+    "No execution graph: the answer came from the semantic cache."
+   ],
+   "where": [
+    "stCaptionContainer",
+    "stFileUploaderDropzoneInstructions",
+    "stMetricDelta"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0@0.85",
+   "bg": "#2F4534",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.14,
+   "need": 4.5,
+   "count": 4,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0@0.85",
+   "bg": "#44345F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.42,
+   "need": 4.5,
+   "count": 2,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.54,
+   "need": 4.5,
+   "count": 109,
+   "examples": [
+    "Provider",
+    "Demo safety",
+    "Routing"
+   ],
+   "where": [
+    "nr-badge.nr-st-pending",
+    "nr-banner-body",
+    "nr-banner.nr-st-pending",
+    "nr-metric"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0@0.85",
+   "bg": "#6B1B34",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.54,
+   "need": 4.5,
+   "count": 5,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery",
+    "💊 Risky medical"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 5.54,
+   "need": 3.0,
+   "count": 2,
+   "examples": [
+    "PENDING banner",
+    "a path line"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#1E1830@0.85",
+   "bg": "#DFA651",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.01,
+   "need": 4.5,
+   "count": 2,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.28,
+   "need": 4.5,
+   "count": 260,
+   "examples": [
+    "The cheapest path to a confident answer, escalating only whe",
+    "mock provider: answers, costs and latencies are simulated, n",
+    "Budget"
+   ],
+   "where": [
+    "nr-answer",
+    "nr-card",
+    "nr-chip-help",
+    "nr-claim-note"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2F4534",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.43,
+   "need": 4.5,
+   "count": 88,
+   "examples": [
+    "small model",
+    "calculator → small",
+    "Saved vs always-large · SIMULATED"
+   ],
+   "where": [
+    "nr-badge.nr-st-cheap",
+    "nr-badge.nr-st-done",
+    "nr-badge.nr-st-reused",
+    "nr-badge.nr-st-saved"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2F4534",
+   "size": "large",
+   "disabled": false,
+   "ratio": 6.43,
+   "need": 3.0,
+   "count": 29,
+   "examples": [
+    "$0.0026",
+    "COST SAVED: from the semantic cache, $0, no model call",
+    "100.0% similar to “What is the capital of Canada?”, answered"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title",
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#44345F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.83,
+   "need": 4.5,
+   "count": 25,
+   "examples": [
+    "RAG + medium",
+    "large model",
+    "retrieval → small"
+   ],
+   "where": [
+    "nr-badge.nr-st-active",
+    "nr-badge.nr-st-notice",
+    "nr-banner-body",
+    "nr-banner.nr-st-active"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#44345F",
+   "size": "large",
+   "disabled": false,
+   "ratio": 6.83,
+   "need": 3.0,
+   "count": 7,
+   "examples": [
+    "BUDGET LIMITED (cap $0.0002 and 5 s)",
+    "Not escalated",
+    "ACTIVE banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title",
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "💰 Budget-limited"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.96,
+   "need": 4.5,
+   "count": 2,
+   "examples": [
+    "📄 Company docs",
+    "🧮 Math"
+   ],
+   "where": [
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "📄 Company docs",
+    "🧮 Math"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#6B1B34",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.1,
+   "need": 4.5,
+   "count": 22,
+   "examples": [
+    "multi-model + verify",
+    "2 models + verifier",
+    "high risk"
+   ],
+   "where": [
+    "nr-badge.nr-st-contradicted",
+    "nr-badge.nr-st-high_risk",
+    "nr-badge.nr-st-review",
+    "nr-banner-body"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "💊 Risky medical"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#6B1B34",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.1,
+   "need": 3.0,
+   "count": 10,
+   "examples": [
+    "HIGH RISK: ESCALATED UP FRONT",
+    "large model (skipped) → multi-model + verify",
+    "HIGH_RISK banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery",
+    "💊 Risky medical"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0@0.85",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.14,
+   "need": 4.5,
+   "count": 1,
+   "examples": [
+    "Why"
+   ],
+   "where": [
+    "nr-why"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#FD971F",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.83,
+   "need": 4.5,
+   "count": 3,
+   "examples": [
+    "..."
+   ],
+   "where": [
+    "stJson"
+   ],
+   "states": [
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#1E1830",
+   "bg": "#DFA651",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 4.5,
+   "count": 44,
+   "examples": [
+    "SIMULATED MODE",
+    "Route it ✦",
+    "SIMULATED"
+   ],
+   "where": [
+    "nr-badge.nr-st-highlight",
+    "nr-badge.nr-st-simulated",
+    "nr-banner-body",
+    "nr-banner.nr-st-highlight"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 3.0,
+   "count": 20,
+   "examples": [
+    "🚀 Live Router",
+    "cheapest path that is still confident",
+    "→"
+   ],
+   "where": [
+    "nr-ladder-arrow",
+    "nr-lead",
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 4.5,
+   "count": 25,
+   "examples": [
+    "🧾 Receipt photo: try the image path",
+    "Run ▸",
+    "Image (optional)"
+   ],
+   "where": [
+    "nr-excard-go",
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#1E1830",
+   "bg": "#DFA651",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 3.0,
+   "count": 6,
+   "examples": [
+    "SIMULATED RESULTS",
+    "13 of 13 logged runs are SIMULATED",
+    "HIGHLIGHT banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "logs"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#44345F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 9.0,
+   "need": 4.5,
+   "count": 18,
+   "examples": [
+    "Node",
+    "Model / engine",
+    "Status"
+   ],
+   "where": [
+    "nr-table.nr-nodes"
+   ],
+   "states": [
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 9.32,
+   "need": 4.5,
+   "count": 179,
+   "examples": [
+    "Mode",
+    "live",
+    "mock (SIMULATED)"
+   ],
+   "where": [
+    "nr-badge.nr-st-error",
+    "nr-banner-body",
+    "nr-banner.nr-st-error",
+    "nr-why"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 9.32,
+   "need": 3.0,
+   "count": 2,
+   "examples": [
+    "ERROR banner",
+    "a path line"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 10.58,
+   "need": 3.0,
+   "count": 63,
+   "examples": [
+    "NeuroRoute",
+    "📊 Benchmark",
+    "🧾 Logs"
+   ],
+   "where": [
+    "nr-brand",
+    "stHeadingWithActionElements",
+    "stMarkdownContainer",
+    "stMetricValue"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 10.58,
+   "need": 4.5,
+   "count": 295,
+   "examples": [
+    "Your question",
+    "Image (optional)",
+    "Drag and drop file"
+   ],
+   "where": [
+    "nr-card",
+    "nr-claim",
+    "nr-claim-ev",
+    "nr-claims-head"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 10.58,
+   "need": 4.5,
+   "count": 32,
+   "examples": [
+    "$0.0001",
+    "$0.025",
+    "0.50"
+   ],
+   "where": [
+    "stSliderTickBarMax",
+    "stSliderTickBarMin"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 12.28,
+   "need": 3.0,
+   "count": 15,
+   "examples": [
+    "$0",
+    "0.0 s",
+    "$0.0032"
+   ],
+   "where": [
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 13.94,
+   "need": 3.0,
+   "count": 59,
+   "examples": [
+    "Ask",
+    "NeuroRoute answers every question on the",
+    ", and climbs to retrieval, bigger models and a verifier only"
+   ],
+   "where": [
+    "nr-answer",
+    "nr-card",
+    "nr-conf-v.nr-num",
+    "nr-excard-t"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 13.94,
+   "need": 4.5,
+   "count": 41,
+   "examples": [
+    "What is the capital of Canada?",
+    "How much does Helix Orbit Pro cost per month?",
+    "A shop sells 12 boxes at $19 each and 7 boxes at $33 each. W"
+   ],
+   "where": [
+    "nr-card",
+    "nr-sig-name",
+    "nr-table.nr-nodes",
+    "stTextAreaRootElement"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F9F8F5",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 16.1,
+   "need": 4.5,
+   "count": 6,
+   "examples": [
+    "{",
+    "}"
+   ],
+   "where": [
+    "stJson"
+   ],
+   "states": [
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "🧾 Receipt photo"
+   ],
+   "gradient": false,
+   "pass": true
+  }
+ ],
+ "unnamed": [
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "sidebar"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "sidebar"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "sidebar"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "📄 Company docs"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "📄 Company docs"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "🧮 Math"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "🧮 Math"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "💊 Risky medical"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "💊 Risky medical"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "testid": "stFileUploaderDropzoneInput",
+   "html": "<input data-testid=\"stFileUploaderDropzoneInput\" accept=\"application/streamlit,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff\" type=\"file\" tabindex=\"-1\" style=\"border: 0",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "benchmark"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "testid": "stBaseButton-headerNoPadding",
+   "html": "<button kind=\"headerNoPadding\" data-testid=\"stBaseButton-headerNoPadding\" aria-label=\"\" class=\"st-emotion-cache-15qehks eacrzsi18\"><svg viewBox=\"0 0 24 24\" aria",
+   "state": "logs"
+  }
+ ],
+ "images": [
+  {
+   "src": "http://localhost:8607/media/bb814efe5b01f9f76db1f625c27391600c94bd160915573403c9",
+   "alt": "0",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "src": "http://localhost:8607/media/4e8c95186a84e8064a0866236f2f4a73b6b8f042f2b13cf2b2aa",
+   "alt": "0",
+   "state": "benchmark"
+  }
+ ],
+ "svgs": [
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "landing"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "landing"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "landing"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "landing"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "sidebar"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "sidebar"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "sidebar"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "sidebar"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "⚡ Easy fact"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "📄 Company docs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "📄 Company docs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "📄 Company docs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "📄 Company docs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧮 Math"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧮 Math"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧮 Math"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧮 Math"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💊 Risky medical"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💊 Risky medical"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💊 Risky medical"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💊 Risky medical"
+  },
+  {
+   "testid": "stJson",
+   "cls": null,
+   "html": "<svg viewBox=\"0 0 15 15\" fill=\"currentColor\" style=\"vertical-align: top; color: rgb(174, 129, 255); height: 1em; width: ",
+   "state": "💊 Risky medical"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🪜 Forced escalation"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "testid": "stJson",
+   "cls": null,
+   "html": "<svg viewBox=\"0 0 15 15\" fill=\"currentColor\" style=\"vertical-align: top; color: rgb(174, 129, 255); height: 1em; width: ",
+   "state": "💰 Budget-limited"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "testid": "stJson",
+   "cls": null,
+   "html": "<svg viewBox=\"0 0 15 15\" fill=\"currentColor\" style=\"vertical-align: top; color: rgb(174, 129, 255); height: 1em; width: ",
+   "state": "🧾 Receipt photo"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "benchmark"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "benchmark"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "benchmark"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "logs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "logs"
+  },
+  {
+   "testid": "stTooltipHoverTarget",
+   "cls": "icon",
+   "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str",
+   "state": "logs"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "split": "dev",
+ "n_dev": 72,
+ "mode": "mock",
+ "simulated": true,
+ "created": "2026-12-07 00:10",
+ "objective": {
+  "cost_target": 0.5,
+  "penalty": 1.0
+ },
+ "params": {
+  "accept.low": 0.9,
+  "accept.medium": 0.78,
+  "accept.high": 0.88,
+  "estimator.flag_threshold": 0.5,
+  "large_model_difficulty": 0.55,
+  "graph.rag_large_difficulty": 0.5,
+  "escalation.rag_min_p": 0.3
+ },
+ "start": {
+  "accept.low": 0.7,
+  "accept.medium": 0.78,
+  "accept.high": 0.88,
+  "estimator.flag_threshold": 0.5,
+  "large_model_difficulty": 0.55,
+  "graph.rag_large_difficulty": 0.4,
+  "escalation.rag_min_p": 0.15
+ },
+ "dev_metrics": {
+  "accuracy": 0.8333333333333334,
+  "avg_cost_usd": 0.0011572190277777778,
+  "avg_latency_ms": 1297.4712499999998,
+  "escalation_rate": 0.4444444444444444
+ },
+ "dev_always_large": {
+  "accuracy": 0.6388888888888888,
+  "avg_cost_usd": 0.002441104166666667
+ },
+ "score": 0.8333333333333334,
+ "evaluations": 53
+}

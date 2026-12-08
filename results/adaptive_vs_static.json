@@ -1,0 +1,146 @@
+{
+ "split": "test",
+ "n_queries": 108,
+ "seeds": 5,
+ "mode": "mock",
+ "simulated": true,
+ "start_thresholds": {
+  "low": 0.9,
+  "medium": 0.78,
+  "high": 0.88
+ },
+ "final_thresholds_mean": {
+  "low": 0.8321,
+  "medium": 0.78,
+  "high": 0.7985
+ },
+ "static": {
+  "accuracy": 0.962962962962963,
+  "cost_per_1k": 1.3319439814814815,
+  "avg_latency_ms": 1351.3360185185186,
+  "escalation_rate": 0.4351851851851852
+ },
+ "adaptive": {
+  "accuracy": 0.9537037037037038,
+  "accuracy_range": [
+   0.9537037037037037,
+   0.9537037037037037
+  ],
+  "cost_per_1k": 1.3090387777777777,
+  "cost_per_1k_range": [
+   1.307879351851852,
+   1.3113716666666666
+  ],
+  "avg_latency_ms": 1230.8712777777778,
+  "escalation_rate": 0.23703703703703702,
+  "updates_per_run": 5.0
+ },
+ "equal_accuracy": {
+  "accuracy": 0.9537037037037038,
+  "static_cheapest_reaching_per_1k": 1.3045196296296298,
+  "static_interpolated_per_1k": 1.30451962962963,
+  "in_range": true,
+  "adaptive_per_1k": 1.3090387777777777
+ },
+ "static_curve": [
+  {
+   "shift": -0.3,
+   "accuracy": 0.9351851851851852,
+   "avg_cost": 0.0012969336111111113,
+   "avg_latency": 1160.6558333333332,
+   "th_low": 0.6000000000000001,
+   "th_medium": 0.55,
+   "th_high": 0.7
+  },
+  {
+   "shift": -0.25,
+   "accuracy": 0.9351851851851852,
+   "avg_cost": 0.0012969336111111113,
+   "avg_latency": 1160.6826851851854,
+   "th_low": 0.65,
+   "th_medium": 0.55,
+   "th_high": 0.7
+  },
+  {
+   "shift": -0.2,
+   "accuracy": 0.9351851851851852,
+   "avg_cost": 0.0012969336111111113,
+   "avg_latency": 1160.7460185185182,
+   "th_low": 0.7,
+   "th_medium": 0.5800000000000001,
+   "th_high": 0.7
+  },
+  {
+   "shift": -0.15,
+   "accuracy": 0.9351851851851852,
+   "avg_cost": 0.0012969336111111113,
+   "avg_latency": 1160.7335185185186,
+   "th_low": 0.75,
+   "th_medium": 0.63,
+   "th_high": 0.73
+  },
+  {
+   "shift": -0.1,
+   "accuracy": 0.9351851851851852,
+   "avg_cost": 0.0012969336111111113,
+   "avg_latency": 1160.7435185185184,
+   "th_low": 0.8,
+   "th_medium": 0.68,
+   "th_high": 0.78
+  },
+  {
+   "shift": -0.06,
+   "accuracy": 0.9537037037037037,
+   "avg_cost": 0.0013045196296296298,
+   "avg_latency": 1205.6853703703705,
+   "th_low": 0.8400000000000001,
+   "th_medium": 0.72,
+   "th_high": 0.8200000000000001
+  },
+  {
+   "shift": -0.03,
+   "accuracy": 0.9629629629629629,
+   "avg_cost": 0.0013183724074074072,
+   "avg_latency": 1277.0683333333332,
+   "th_low": 0.87,
+   "th_medium": 0.75,
+   "th_high": 0.85
+  },
+  {
+   "shift": 0.0,
+   "accuracy": 0.9629629629629629,
+   "avg_cost": 0.0013319439814814815,
+   "avg_latency": 1351.3428703703705,
+   "th_low": 0.9,
+   "th_medium": 0.78,
+   "th_high": 0.88
+  },
+  {
+   "shift": 0.03,
+   "accuracy": 0.9629629629629629,
+   "avg_cost": 0.001350038425925926,
+   "avg_latency": 1430.346111111111,
+   "th_low": 0.93,
+   "th_medium": 0.81,
+   "th_high": 0.91
+  },
+  {
+   "shift": 0.06,
+   "accuracy": 0.9629629629629629,
+   "avg_cost": 0.001355866203703704,
+   "avg_latency": 1459.8276851851854,
+   "th_low": 0.95,
+   "th_medium": 0.8400000000000001,
+   "th_high": 0.94
+  },
+  {
+   "shift": 0.08,
+   "accuracy": 0.9629629629629629,
+   "avg_cost": 0.001355866203703704,
+   "avg_latency": 1459.964074074074,
+   "th_low": 0.95,
+   "th_medium": 0.86,
+   "th_high": 0.96
+  }
+ ]
+}

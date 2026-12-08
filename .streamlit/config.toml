@@ -1,0 +1,15 @@
+# GENERATED from ui/theme.py by `python -m ui.theme --write-config`. Do not edit: change the tokens there.
+# Dark theme: near-black background, surface cards, almond-cream text, anzac accent.
+[theme]
+base = "dark"
+primaryColor = "#DFA651"
+backgroundColor = "#1E1830"
+secondaryBackgroundColor = "#2A2142"
+textColor = "#DFC9A0"
+font = "sans serif"
+baseFontSize = 18          # Streamlit >= 1.46; older versions ignore it (ui/styles.css also scales text)
+
+[client]
+toolbarMode = "minimal"           # no developer menu or deploy button on the projector
+showSidebarNavigation = false
+showErrorDetails = "none"         # never a raw traceback: app.py logs errors and shows a friendly message

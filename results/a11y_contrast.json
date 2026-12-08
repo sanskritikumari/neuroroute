@@ -1,0 +1,910 @@
+{
+ "pairs": [
+  {
+   "fg": "#DFC9A0@0.40",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 2.78,
+   "need": 4.5,
+   "count": 16,
+   "examples": [
+    "Max cost per query ($)",
+    "Max latency per query (s)"
+   ],
+   "where": [
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": false
+  },
+  {
+   "fg": "#DFC9A0@0.60",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 4.62,
+   "need": 4.5,
+   "count": 21,
+   "examples": [
+    "Limit 200MB per file",
+    "• PNG, JPG, JPEG, WEBP, BMP, TIF, TIFF",
+    "target ≥ 95% ✓"
+   ],
+   "where": [
+    "stFileUploaderDropzoneInstructions",
+    "stMetricDelta"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#9A461F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.24,
+   "need": 4.5,
+   "count": 21,
+   "examples": [
+    "small → RAG + medium",
+    "escalated",
+    "small model → RAG + medium"
+   ],
+   "where": [
+    "nr-badge.nr-st-escalated",
+    "nr-banner-path",
+    "nr-banner.nr-st-escalated",
+    "nr-escbar.nr-st-escalated"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#9A461F",
+   "size": "large",
+   "disabled": false,
+   "ratio": 5.24,
+   "need": 3.0,
+   "count": 5,
+   "examples": [
+    "ESCALATED",
+    "The small model answered with confidence 0.24, below the 0.9",
+    "ESCALATE to RAG + medium:"
+   ],
+   "where": [
+    "nr-banner-body",
+    "nr-banner-title",
+    "nr-escbar.nr-st-escalated"
+   ],
+   "states": [
+    "gallery",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 5.54,
+   "need": 4.5,
+   "count": 175,
+   "examples": [
+    "6/7",
+    "Provider",
+    "Demo safety"
+   ],
+   "where": [
+    "nr-badge.nr-st-pending",
+    "nr-banner-body",
+    "nr-banner.nr-st-pending",
+    "nr-metric"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 5.54,
+   "need": 3.0,
+   "count": 2,
+   "examples": [
+    "PENDING banner",
+    "a path line"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#AC9A86",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.28,
+   "need": 4.5,
+   "count": 445,
+   "examples": [
+    "The cheapest path to a confident answer, escalating only whe",
+    "mock provider: answers, costs and latencies are simulated, n",
+    "Budget"
+   ],
+   "where": [
+    "nr-answer",
+    "nr-card",
+    "nr-chip-help",
+    "nr-claim-note"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2F4534",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.43,
+   "need": 4.5,
+   "count": 111,
+   "examples": [
+    "small model",
+    "calculator → small",
+    "Saved vs always-large · SIMULATED"
+   ],
+   "where": [
+    "nr-badge.nr-st-cheap",
+    "nr-badge.nr-st-done",
+    "nr-badge.nr-st-reused",
+    "nr-badge.nr-st-saved"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2F4534",
+   "size": "large",
+   "disabled": false,
+   "ratio": 6.43,
+   "need": 3.0,
+   "count": 20,
+   "examples": [
+    "$0.0025",
+    "No escalation needed: answered on the first path",
+    "$0.0047"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title",
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#44345F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 6.83,
+   "need": 4.5,
+   "count": 31,
+   "examples": [
+    "RAG + medium",
+    "large model",
+    "retrieval → small"
+   ],
+   "where": [
+    "nr-badge.nr-st-active",
+    "nr-badge.nr-st-notice",
+    "nr-banner-body",
+    "nr-banner.nr-st-active"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#44345F",
+   "size": "large",
+   "disabled": false,
+   "ratio": 6.83,
+   "need": 3.0,
+   "count": 7,
+   "examples": [
+    "BUDGET LIMITED (cap $0.0002 and 5 s)",
+    "Not escalated",
+    "ACTIVE banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title",
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "💰 Budget-limited"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#6B1B34",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.1,
+   "need": 4.5,
+   "count": 27,
+   "examples": [
+    "multi-model + verify",
+    "2 models + verifier",
+    "high risk"
+   ],
+   "where": [
+    "nr-badge.nr-st-contradicted",
+    "nr-badge.nr-st-high_risk",
+    "nr-badge.nr-st-review",
+    "nr-banner-body"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "💊 Risky medical"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#6B1B34",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.1,
+   "need": 3.0,
+   "count": 10,
+   "examples": [
+    "HIGH RISK: ESCALATED UP FRONT",
+    "large model (skipped) → multi-model + verify",
+    "HIGH_RISK banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery",
+    "💊 Risky medical"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#241D39",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.41,
+   "need": 4.5,
+   "count": 6,
+   "examples": [
+    "summary.csv",
+    "results",
+    "python scripts/projection.py"
+   ],
+   "where": [
+    "stCaptionContainer"
+   ],
+   "states": [
+    "benchmark",
+    "logs"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#FD971F",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.83,
+   "need": 4.5,
+   "count": 7,
+   "examples": [
+    "..."
+   ],
+   "where": [
+    "stJson"
+   ],
+   "states": [
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#1E1830",
+   "bg": "#DFA651",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 4.5,
+   "count": 46,
+   "examples": [
+    "SIMULATED MODE",
+    "Route it ✦",
+    "SIMULATED"
+   ],
+   "where": [
+    "nr-badge.nr-st-highlight",
+    "nr-badge.nr-st-simulated",
+    "nr-banner-body",
+    "nr-banner.nr-st-highlight"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 3.0,
+   "count": 20,
+   "examples": [
+    "🚀 Live Router",
+    "cheapest path that is still confident",
+    "→"
+   ],
+   "where": [
+    "nr-ladder-arrow",
+    "nr-lead",
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFA651",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 4.5,
+   "count": 28,
+   "examples": [
+    "🧾 Receipt photo: try the image path",
+    "Run ▸",
+    "Full trace and JSON"
+   ],
+   "where": [
+    "nr-excard-go",
+    "stMarkdownContainer"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#1E1830",
+   "bg": "#DFA651",
+   "size": "large",
+   "disabled": false,
+   "ratio": 7.9,
+   "need": 3.0,
+   "count": 6,
+   "examples": [
+    "SIMULATED RESULTS",
+    "20 of 20 logged runs are SIMULATED",
+    "HIGHLIGHT banner"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "logs"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#44345F",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 9.0,
+   "need": 4.5,
+   "count": 42,
+   "examples": [
+    "Node",
+    "Model / engine",
+    "Status"
+   ],
+   "where": [
+    "nr-table.nr-nodes"
+   ],
+   "states": [
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 9.32,
+   "need": 4.5,
+   "count": 193,
+   "examples": [
+    "Mode",
+    "live",
+    "mock (SIMULATED)"
+   ],
+   "where": [
+    "nr-badge.nr-st-error",
+    "nr-banner-body",
+    "nr-banner.nr-st-error",
+    "nr-why"
+   ],
+   "states": [
+    "benchmark",
+    "gallery",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2A2142",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 9.32,
+   "need": 4.5,
+   "count": 16,
+   "examples": [
+    "$0.002",
+    "5.00",
+    "$0.0002"
+   ],
+   "where": [
+    "stSliderThumbValue"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 9.32,
+   "need": 3.0,
+   "count": 2,
+   "examples": [
+    "ERROR banner",
+    "a path line"
+   ],
+   "where": [
+    "nr-banner-path",
+    "nr-banner-title"
+   ],
+   "states": [
+    "gallery"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 10.58,
+   "need": 3.0,
+   "count": 76,
+   "examples": [
+    "NeuroRoute",
+    "📊 Benchmark",
+    "🧾 Logs"
+   ],
+   "where": [
+    "nr-brand",
+    "stHeadingWithActionElements",
+    "stMarkdownContainer",
+    "stMetricValue"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 10.58,
+   "need": 4.5,
+   "count": 358,
+   "examples": [
+    "Your question",
+    "Image (optional)",
+    "Drag and drop file"
+   ],
+   "where": [
+    "nr-card",
+    "nr-claim",
+    "nr-claim-ev",
+    "nr-claims-head"
+   ],
+   "states": [
+    "benchmark",
+    "landing",
+    "logs",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#DFC9A0",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": true,
+   "ratio": 10.58,
+   "need": 4.5,
+   "count": 32,
+   "examples": [
+    "$0.0001",
+    "$0.025",
+    "0.50"
+   ],
+   "where": [
+    "stSliderTickBarMax",
+    "stSliderTickBarMin"
+   ],
+   "states": [
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#2A2142",
+   "size": "large",
+   "disabled": false,
+   "ratio": 12.28,
+   "need": 3.0,
+   "count": 15,
+   "examples": [
+    "$0.000076",
+    "0.3 s",
+    "$0.000170"
+   ],
+   "where": [
+    "nr-num"
+   ],
+   "states": [
+    "gallery",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#1E1830",
+   "size": "large",
+   "disabled": false,
+   "ratio": 13.94,
+   "need": 3.0,
+   "count": 77,
+   "examples": [
+    "Ask",
+    "NeuroRoute answers every question on the",
+    ", and climbs to retrieval, bigger models and a verifier only"
+   ],
+   "where": [
+    "nr-answer",
+    "nr-card",
+    "nr-conf-v.nr-num",
+    "nr-excard-t"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F1E7D4",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 13.94,
+   "need": 4.5,
+   "count": 84,
+   "examples": [
+    "What is the capital of Canada?",
+    "threshold 0.90",
+    "Log-probs"
+   ],
+   "where": [
+    "nr-card",
+    "nr-num",
+    "nr-sig-name",
+    "nr-table.nr-nodes"
+   ],
+   "states": [
+    "gallery",
+    "landing",
+    "sidebar",
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  },
+  {
+   "fg": "#F9F8F5",
+   "bg": "#1E1830",
+   "size": "normal",
+   "disabled": false,
+   "ratio": 16.1,
+   "need": 4.5,
+   "count": 14,
+   "examples": [
+    "{",
+    "}"
+   ],
+   "where": [
+    "stJson"
+   ],
+   "states": [
+    "⚡ Easy fact",
+    "💊 Risky medical",
+    "💰 Budget-limited",
+    "📄 Company docs",
+    "🧮 Math",
+    "🧾 Receipt photo",
+    "🪜 Forced escalation"
+   ],
+   "gradient": false,
+   "pass": true
+  }
+ ],
+ "unnamed": [],
+ "images": [],
+ "svgs": []
+}

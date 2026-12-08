@@ -1,0 +1,26 @@
+{
+ "distinct_questions": 360,
+ "stream_length": 2000,
+ "with_replacement": true,
+ "streams": 30,
+ "mu": 0.2,
+ "final_regret": {
+  "LinUCB": 318.33,
+  "Thompson sampling": 334.96,
+  "\u03b5-greedy (no context)": 340.19,
+  "random": 442.19,
+  "rule-based router": 557.87,
+  "learned router (offline)": 304.16,
+  "best fixed rung (hindsight)": 287.32
+ },
+ "regret_per_query_last_quarter": {
+  "LinUCB": 0.1533,
+  "Thompson sampling": 0.1583,
+  "\u03b5-greedy (no context)": 0.1616,
+  "random": 0.2199,
+  "rule-based router": 0.2758,
+  "learned router (offline)": 0.1556,
+  "best fixed rung (hindsight)": 0.1453
+ },
+ "simulated": true
+}

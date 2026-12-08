@@ -1,0 +1,46 @@
+# ---- secrets: never commit ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# ---- caches ----
+.cache/
+cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- runtime logs and state (contain the queries people typed) ----
+logs/
+*.log
+data/thresholds.json
+data/chroma/
+
+# ---- benchmark runs: timestamped folders and the scoring cache are regenerated;
+#      the summary, per-query CSV, charts and failure analysis in results/ ARE committed (the README uses them) ----
+results/benchmark/
+results/benchmark_public/
+results/cache/
+results/optimizer_*/
+results/healthcheck.json
+
+# ---- environments and editors ----
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.zip
+data/demo/cache/mock_*.json
+
+# ---- public benchmark sources (re-downloaded by eval/public.py --download; the built subsets ARE committed) ----
+eval/public/raw/

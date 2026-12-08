@@ -1,0 +1,33 @@
+# NeuroRoute benchmark (mock mode, 108 queries)
+
+**Split: test** (held out: never used for tuning) · thresholds/gates tuned on dev (2026-12-07 00:10)
+
+> **SIMULATED**: LLM_PROVIDER=mock. Simulated models, no API calls; these numbers are not real.
+
+| System | Accuracy | Easy | Moderate | High-risk | Avg cost | Avg latency | p95 latency | Escalation rate | Router overhead (cost) | Router overhead (latency) | Misroute rate | Human review | Review: truly wrong | Review: wrongly flagged |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| always_small | 60.2% | 94% | 33% | 53% | $0.000025 | 170 ms | 189 ms | 0.0% | 0.0% | 0.0% | 56.9% | 0 | 0 | 0 |
+| always_large | 67.6% | 100% | 50% | 53% | $0.002424 | 1,908 ms | 2,146 ms | 0.0% | 0.0% | 0.0% | 0.0% | 0 | 0 | 0 |
+| fixed_rag_large | 91.7% | 100% | 94% | 81% | $0.002602 | 1,922 ms | 2,169 ms | 0.0% | 0.0% | 0.0% | 0.0% | 0 | 0 | 0 |
+| kitchen_sink | 93.5% | 100% | 100% | 81% | $0.002725 | 2,606 ms | 2,857 ms | 0.0% | 0.0% | 0.0% | 0.0% | 0 | 0 | 0 |
+| neuroroute | 96.3% | 100% | 97% | 92% | $0.001332 | 1,352 ms | 4,710 ms | 43.5% | 3.9% | 13.9% | 2.8% | 11 | 1 | 10 |
+| learned_router | 82.4% | 100% | 81% | 67% | $0.000483 | 1,028 ms | 2,263 ms | 0.0% | 10.8% | 18.4% | 8.3% | 0 | 0 | 0 |
+| neuroroute_learned | 93.5% | 100% | 94% | 86% | $0.001616 | 1,564 ms | 4,711 ms | 13.0% | 3.2% | 12.1% | 0.0% | 11 | 3 | 8 |
+| neuroroute_no_confidence | 83.3% | 94% | 72% | 83% | $0.000725 | 890 ms | 2,794 ms | 0.0% | 7.2% | 21.1% | 20.8% | 10 | 1 | 9 |
+| neuroroute_no_escalation | 82.4% | 94% | 72% | 81% | $0.000853 | 942 ms | 2,806 ms | 0.0% | 6.1% | 19.9% | 20.8% | 9 | 2 | 7 |
+| neuroroute_no_risk | 94.4% | 100% | 97% | 86% | $0.000175 | 761 ms | 1,611 ms | 56.5% | 29.7% | 24.7% | 5.6% | 0 | 0 | 0 |
+| neuroroute_no_graph | 91.7% | 100% | 89% | 86% | $0.001511 | 1,486 ms | 4,834 ms | 52.8% | 3.4% | 12.7% | 6.9% | 12 | 3 | 9 |
+
+| System | Accuracy vs always_large | Cost reduction vs always_large | Latency reduction vs always_large |
+|---|---|---|---|
+| always_small | 89.0% | 99.0% | 91.1% |
+| always_large | 100.0% | 0.0% | 0.0% |
+| fixed_rag_large | 135.6% | -7.3% | -0.7% |
+| kitchen_sink | 138.4% | -12.4% | -36.6% |
+| neuroroute | 142.5% | 45.1% | 29.1% |
+| learned_router | 121.9% | 80.1% | 46.1% |
+| neuroroute_learned | 138.4% | 33.3% | 18.0% |
+| neuroroute_no_confidence | 123.3% | 70.1% | 53.4% |
+| neuroroute_no_escalation | 121.9% | 64.8% | 50.6% |
+| neuroroute_no_risk | 139.7% | 92.8% | 60.1% |
+| neuroroute_no_graph | 135.6% | 37.7% | 22.1% |

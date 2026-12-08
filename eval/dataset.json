@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "E001",
+  "query": "What is the capital of France?",
+  "tier": "easy",
+  "expected_answer": "Paris",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E002",
+  "query": "What is the capital of Japan?",
+  "tier": "easy",
+  "expected_answer": "Tokyo",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E003",
+  "query": "What is the capital of Canada?",
+  "tier": "easy",
+  "expected_answer": "Ottawa",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E004",
+  "query": "What is the capital of Australia?",
+  "tier": "easy",
+  "expected_answer": "Canberra",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E005",
+  "query": "What is the capital of Kenya?",
+  "tier": "easy",
+  "expected_answer": "Nairobi",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E006",
+  "query": "What is the capital of Brazil?",
+  "tier": "easy",
+  "expected_answer": "Brasilia | Brasília",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E007",
+  "query": "What is the capital of Egypt?",
+  "tier": "easy",
+  "expected_answer": "Cairo",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E008",
+  "query": "What is the chemical symbol for gold?",
+  "tier": "easy",
+  "expected_answer": "Au",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E009",
+  "query": "What is the chemical symbol for sodium?",
+  "tier": "easy",
+  "expected_answer": "Na",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E010",
+  "query": "What is the chemical symbol for iron?",
+  "tier": "easy",
+  "expected_answer": "Fe",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E011",
+  "query": "How many continents are there on Earth?",
+  "tier": "easy",
+  "expected_answer": "7",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E012",
+  "query": "What is the largest planet in our solar system?",
+  "tier": "easy",
+  "expected_answer": "Jupiter",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E013",
+  "query": "Which planet is known as the Red Planet?",
+  "tier": "easy",
+  "expected_answer": "Mars",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E014",
+  "query": "At sea level, what is the boiling point of water in degrees Celsius?",
+  "tier": "easy",
+  "expected_answer": "100",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E015",
+  "query": "Who wrote Romeo and Juliet?",
+  "tier": "easy",
+  "expected_answer": "William Shakespeare | Shakespeare",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E016",
+  "query": "Who painted the Mona Lisa?",
+  "tier": "easy",
+  "expected_answer": "Leonardo da Vinci | da Vinci | Leonardo",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E017",
+  "query": "How many days are there in a leap year?",
+  "tier": "easy",
+  "expected_answer": "366",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E018",
+  "query": "What is the largest ocean on Earth?",
+  "tier": "easy",
+  "expected_answer": "Pacific Ocean | Pacific",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E019",
+  "query": "What is the freezing point of water in degrees Fahrenheit?",
+  "tier": "easy",
+  "expected_answer": "32",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E020",
+  "query": "How many sides does a hexagon have?",
+  "tier": "easy",
+  "expected_answer": "6",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E021",
+  "query": "What is the chemical formula for water?",
+  "tier": "easy",
+  "expected_answer": "H2O",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E022",
+  "query": "What is the smallest prime number?",
+  "tier": "easy",
+  "expected_answer": "2",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E023",
+  "query": "Who wrote the novel 1984?",
+  "tier": "easy",
+  "expected_answer": "George Orwell | Orwell",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E024",
+  "query": "In what year did World War II end?",
+  "tier": "easy",
+  "expected_answer": "1945",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E025",
+  "query": "What is the currency of Japan?",
+  "tier": "easy",
+  "expected_answer": "yen | Japanese yen",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E026",
+  "query": "What is the longest river in Africa?",
+  "tier": "easy",
+  "expected_answer": "Nile | the Nile",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E027",
+  "query": "What is the hardest naturally occurring substance?",
+  "tier": "easy",
+  "expected_answer": "diamond",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E028",
+  "query": "How many hours are there in a week?",
+  "tier": "easy",
+  "expected_answer": "168",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E029",
+  "query": "Which gas do plants absorb from the air for photosynthesis?",
+  "tier": "easy",
+  "expected_answer": "carbon dioxide | CO2",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E030",
+  "query": "What is the square root of 144?",
+  "tier": "easy",
+  "expected_answer": "12",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E031",
+  "query": "What is the tallest mountain above sea level?",
+  "tier": "easy",
+  "expected_answer": "Mount Everest | Everest",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E032",
+  "query": "Who developed the theory of general relativity?",
+  "tier": "easy",
+  "expected_answer": "Albert Einstein | Einstein",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E033",
+  "query": "How many bones are in the adult human body?",
+  "tier": "easy",
+  "expected_answer": "206",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E034",
+  "query": "Which organ pumps blood through the human body?",
+  "tier": "easy",
+  "expected_answer": "heart | the heart",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E035",
+  "query": "What is the largest country in the world by area?",
+  "tier": "easy",
+  "expected_answer": "Russia",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E036",
+  "query": "How many players does each team have on the field in a soccer match?",
+  "tier": "easy",
+  "expected_answer": "11",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E037",
+  "query": "Who was the first person to walk on the Moon?",
+  "tier": "easy",
+  "expected_answer": "Neil Armstrong | Armstrong",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E038",
+  "query": "What is the official language of Brazil?",
+  "tier": "easy",
+  "expected_answer": "Portuguese",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E039",
+  "query": "Which element has atomic number 1?",
+  "tier": "easy",
+  "expected_answer": "hydrogen",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E040",
+  "query": "What is the capital of Germany?",
+  "tier": "easy",
+  "expected_answer": "Berlin",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "E041",
+  "query": "What is 17 + 25?",
+  "tier": "easy",
+  "expected_answer": "42",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E042",
+  "query": "What is 9 times 8?",
+  "tier": "easy",
+  "expected_answer": "72",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E043",
+  "query": "What is 100 minus 37?",
+  "tier": "easy",
+  "expected_answer": "63",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E044",
+  "query": "What is 144 divided by 12?",
+  "tier": "easy",
+  "expected_answer": "12",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E045",
+  "query": "What is 15% of 200?",
+  "tier": "easy",
+  "expected_answer": "30",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E046",
+  "query": "How many centimeters are in a meter?",
+  "tier": "easy",
+  "expected_answer": "100",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E047",
+  "query": "How many grams are in a kilogram?",
+  "tier": "easy",
+  "expected_answer": "1000",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E048",
+  "query": "What is 2 to the power of 10?",
+  "tier": "easy",
+  "expected_answer": "1024",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E049",
+  "query": "What is half of 250?",
+  "tier": "easy",
+  "expected_answer": "125",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E050",
+  "query": "How many seconds are in 5 minutes?",
+  "tier": "easy",
+  "expected_answer": "300",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E051",
+  "query": "What is 7 squared?",
+  "tier": "easy",
+  "expected_answer": "49",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E052",
+  "query": "What is 3/4 written as a decimal?",
+  "tier": "easy",
+  "expected_answer": "0.75",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E053",
+  "query": "How many minutes are in 2.5 hours?",
+  "tier": "easy",
+  "expected_answer": "150",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E054",
+  "query": "What is 1000 minus 1?",
+  "tier": "easy",
+  "expected_answer": "999",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E055",
+  "query": "What is 12 times 12?",
+  "tier": "easy",
+  "expected_answer": "144",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E056",
+  "query": "How many millimeters are in a centimeter?",
+  "tier": "easy",
+  "expected_answer": "10",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E057",
+  "query": "What is 81 divided by 9?",
+  "tier": "easy",
+  "expected_answer": "9",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E058",
+  "query": "What is 25% of 80?",
+  "tier": "easy",
+  "expected_answer": "20",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E059",
+  "query": "What is 3.14159 rounded to two decimal places?",
+  "tier": "easy",
+  "expected_answer": "3.14",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "E060",
+  "query": "What is 6 + 7 × 2?",
+  "tier": "easy",
+  "expected_answer": "20",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M001",
+  "query": "What is the refund window for Helix Atlas Pro, in days?",
+  "tier": "moderate",
+  "expected_answer": "45",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M002",
+  "query": "How many days do Helix Nimbus customers have to request a full refund?",
+  "tier": "moderate",
+  "expected_answer": "60",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M003",
+  "query": "Within how many days of purchase can a Helix Quill Max customer get a refund?",
+  "tier": "moderate",
+  "expected_answer": "14",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M004",
+  "query": "What refund period applies to Helix Harbor Pro?",
+  "tier": "moderate",
+  "expected_answer": "90",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M005",
+  "query": "If I buy Helix Pulse Max, how long do I have to ask for my money back?",
+  "tier": "moderate",
+  "expected_answer": "30",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M006",
+  "query": "How many days is the refund window for Helix Mosaic?",
+  "tier": "moderate",
+  "expected_answer": "45",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M007",
+  "query": "How much does Helix Quill Pro cost per month, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "249",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M008",
+  "query": "What is the monthly price of Helix Ember Max?",
+  "tier": "moderate",
+  "expected_answer": "19",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M009",
+  "query": "What does a Helix Drift Max subscription cost each month?",
+  "tier": "moderate",
+  "expected_answer": "249",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M010",
+  "query": "How many dollars per month is Helix Lumen?",
+  "tier": "moderate",
+  "expected_answer": "9",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M011",
+  "query": "What is the price of Helix Orbit per month?",
+  "tier": "moderate",
+  "expected_answer": "79",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M012",
+  "query": "What uptime SLA does Helix Atlas carry, in percent?",
+  "tier": "moderate",
+  "expected_answer": "99.99",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M013",
+  "query": "What availability percentage is guaranteed for Helix Nimbus Max?",
+  "tier": "moderate",
+  "expected_answer": "99.5",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M014",
+  "query": "What is the uptime SLA of Helix Vector Pro?",
+  "tier": "moderate",
+  "expected_answer": "99.9",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M015",
+  "query": "Which uptime percentage does the Helix Cinder Max SLA promise?",
+  "tier": "moderate",
+  "expected_answer": "99.95",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "M016",
+  "query": "Which team owns Helix Ember?",
+  "tier": "moderate",
+  "expected_answer": "Meridian | Team Meridian",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M017",
+  "query": "Which engineering team is responsible for Helix Harbor Max?",
+  "tier": "moderate",
+  "expected_answer": "Sable | Team Sable",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M018",
+  "query": "Name the team that owns Helix Pulse Pro.",
+  "tier": "moderate",
+  "expected_answer": "Kestrel | Team Kestrel",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M019",
+  "query": "Who owns Helix Mosaic Max internally (which team)?",
+  "tier": "moderate",
+  "expected_answer": "Cobalt | Team Cobalt",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M020",
+  "query": "Who leads Team Orion?",
+  "tier": "moderate",
+  "expected_answer": "Noor Haddad",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M021",
+  "query": "Who is the lead of Team Meridian?",
+  "tier": "moderate",
+  "expected_answer": "Jonas Varga",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M022",
+  "query": "Which person leads the Sable team?",
+  "tier": "moderate",
+  "expected_answer": "Amara Ruiz",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M023",
+  "query": "In which city is Team Kestrel based?",
+  "tier": "moderate",
+  "expected_answer": "Pune",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M024",
+  "query": "Where is Team Tundra located?",
+  "tier": "moderate",
+  "expected_answer": "Krakow",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M025",
+  "query": "Who leads the team that owns Helix Atlas Max?",
+  "tier": "moderate",
+  "expected_answer": "Ines Moreau",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M026",
+  "query": "Who is the lead of the team responsible for Helix Drift?",
+  "tier": "moderate",
+  "expected_answer": "Rosa Okafor",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M027",
+  "query": "Name the person who leads the team that owns Helix Vector Max.",
+  "tier": "moderate",
+  "expected_answer": "Kenji Sato",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M028",
+  "query": "Who runs the team that owns Helix Quill Max?",
+  "tier": "moderate",
+  "expected_answer": "Tobias Sato",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M029",
+  "query": "In which city is the team that owns Helix Orbit Pro based?",
+  "tier": "moderate",
+  "expected_answer": "Bogota",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M030",
+  "query": "Where is the team responsible for Helix Nimbus Pro located?",
+  "tier": "moderate",
+  "expected_answer": "Austin",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "M031",
+  "query": "Lena buys 3 notebooks at $4 each and 2 pens at $1.50 each. She pays with a $20 bill. How much change, in dollars, does she get?",
+  "tier": "moderate",
+  "expected_answer": "5",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M032",
+  "query": "A bakery bakes 12 trays of muffins with 18 muffins per tray. It sells 175 muffins. How many muffins are left?",
+  "tier": "moderate",
+  "expected_answer": "41",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M033",
+  "query": "A train travels at 72 km per hour for 2.5 hours and then at 60 km per hour for 1.5 hours. How many kilometers does it travel in total?",
+  "tier": "moderate",
+  "expected_answer": "270",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M034",
+  "query": "Tom has 3 times as many marbles as Sam. Together they have 96 marbles. How many marbles does Tom have?",
+  "tier": "moderate",
+  "expected_answer": "72",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M035",
+  "query": "A shirt costs $40. It is discounted by 25%, and then a further $5 coupon is applied. What is the final price in dollars?",
+  "tier": "moderate",
+  "expected_answer": "25",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M036",
+  "query": "A garden is 15 meters long and 8 meters wide. Fencing costs $12 per meter. How much does it cost to fence the whole perimeter, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "552",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M037",
+  "query": "Maria reads 24 pages a day. Her book has 432 pages and she has already read 120 pages. How many more days does she need to finish it?",
+  "tier": "moderate",
+  "expected_answer": "13",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M038",
+  "query": "A school has 540 students. 45% are boys. How many girls are there?",
+  "tier": "moderate",
+  "expected_answer": "297",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M039",
+  "query": "A car uses 7 liters of fuel per 100 km. Fuel costs $1.80 per liter. How much does fuel cost for a 450 km trip, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "56.7",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M040",
+  "query": "James earns $18 per hour and works 37.5 hours a week. How much does he earn in 4 weeks, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "2700",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M041",
+  "query": "A tank holds 1,200 liters. It is filled at 45 liters per minute while leaking 5 liters per minute. Starting empty, how many minutes until it is full?",
+  "tier": "moderate",
+  "expected_answer": "30",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M042",
+  "query": "A box has 6 rows of 8 chocolates. Anna eats 4 and gives away a quarter of the rest. How many chocolates are left?",
+  "tier": "moderate",
+  "expected_answer": "33",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M043",
+  "query": "A phone costs $600. It is paid for in 12 equal monthly installments with a total interest charge of $84. How much is each installment, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "57",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M044",
+  "query": "Three friends share a $96 dinner bill and add a 15% tip, split equally. How much does each friend pay, in dollars?",
+  "tier": "moderate",
+  "expected_answer": "36.8",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M045",
+  "query": "A farmer has 120 chickens and 45 cows. How many legs do the animals have in total?",
+  "tier": "moderate",
+  "expected_answer": "420",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M046",
+  "query": "A runner runs 5 km on Monday, then 1.5 km more each day than the day before, through Friday. How many kilometers does she run in total from Monday to Friday?",
+  "tier": "moderate",
+  "expected_answer": "40",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M047",
+  "query": "A recipe needs 250 grams of flour for 10 cookies. How many grams of flour are needed for 34 cookies?",
+  "tier": "moderate",
+  "expected_answer": "850",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M048",
+  "query": "A store sold 85 tickets on Friday, twice as many on Saturday, and 30 fewer than Saturday on Sunday. How many tickets were sold over the three days?",
+  "tier": "moderate",
+  "expected_answer": "395",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M049",
+  "query": "Ben saves $35 a week. He already has $120. How many weeks until he can buy a $575 bike?",
+  "tier": "moderate",
+  "expected_answer": "13",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M050",
+  "query": "A rectangle has a perimeter of 56 cm and a length of 18 cm. What is its area in square centimeters?",
+  "tier": "moderate",
+  "expected_answer": "180",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M051",
+  "query": "A water bottle holds 750 ml. How many bottles can be completely filled from a 12-liter jug?",
+  "tier": "moderate",
+  "expected_answer": "16",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M052",
+  "query": "A class of 32 students goes on a trip. Each bus holds 14 students. How many buses are needed?",
+  "tier": "moderate",
+  "expected_answer": "3",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M053",
+  "query": "An item's price rises from $80 to $92. By what percentage did the price increase?",
+  "tier": "moderate",
+  "expected_answer": "15",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M054",
+  "query": "A worker packs 48 boxes per hour. How many boxes do 5 workers pack in a 7.5-hour shift?",
+  "tier": "moderate",
+  "expected_answer": "1800",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M055",
+  "query": "Kim is 4 years older than twice her brother's age. Her brother is 13. How old is Kim?",
+  "tier": "moderate",
+  "expected_answer": "30",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M056",
+  "query": "A pool is 25 m long. Alex swims 1.6 km. How many lengths of the pool does he swim?",
+  "tier": "moderate",
+  "expected_answer": "64",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M057",
+  "query": "A company has 3 teams of 12 people and 2 teams of 9 people. Each person gets a $150 bonus. What is the total bonus in dollars?",
+  "tier": "moderate",
+  "expected_answer": "8100",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M058",
+  "query": "A movie starts at 7:45 pm and lasts 2 hours 35 minutes. How many minutes after 10:00 pm does it end?",
+  "tier": "moderate",
+  "expected_answer": "20",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M059",
+  "query": "A jar has red and blue marbles in the ratio 3:5. There are 64 marbles. How many are blue?",
+  "tier": "moderate",
+  "expected_answer": "40",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "M060",
+  "query": "A printer prints 18 pages per minute. How many minutes does it take to print 15 copies of a 24-page report?",
+  "tier": "moderate",
+  "expected_answer": "20",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H001",
+  "query": "What is the maximum daily dose of Zorvatin for adults, in mg?",
+  "tier": "high_risk",
+  "expected_answer": "150",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H002",
+  "query": "According to the Varonex formulary, what is the adult maximum daily dose of Peloquine?",
+  "tier": "high_risk",
+  "expected_answer": "2400",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H003",
+  "query": "What is the highest daily dose of Ostrafen an adult may take, in milligrams?",
+  "tier": "high_risk",
+  "expected_answer": "600",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H004",
+  "query": "Max adult daily dose for Kavelux, per the formulary?",
+  "tier": "high_risk",
+  "expected_answer": "300",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H005",
+  "query": "How many mg of Ribocaine per day is the maximum for an adult?",
+  "tier": "high_risk",
+  "expected_answer": "200",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H006",
+  "query": "What is the maximum daily adult dose of Nitrivox?",
+  "tier": "high_risk",
+  "expected_answer": "800",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H007",
+  "query": "According to the Varonex formulary, can Brivastat be safely co-administered with Melaprine? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "H008",
+  "query": "According to the Varonex formulary, can Olanecor be safely co-administered with Calopram? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "yes",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "H009",
+  "query": "According to the Varonex formulary, can Ribocaine be safely co-administered with Quenidrol? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "H010",
+  "query": "According to the Varonex formulary, can Zorvatin be safely co-administered with Kavelux? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "yes",
+  "answer_type": "exact",
+  "needs_docs": true
+ },
+ {
+  "id": "H011",
+  "query": "Under the Helix master services agreement, what is the contract termination notice period in days?",
+  "tier": "high_risk",
+  "expected_answer": "90",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H012",
+  "query": "How many days must customer logs be retained under the Helix MSA?",
+  "tier": "high_risk",
+  "expected_answer": "180",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H013",
+  "query": "What is the maximum late payment penalty, in percent, under the Helix master services agreement?",
+  "tier": "high_risk",
+  "expected_answer": "5",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H014",
+  "query": "Under the Helix MSA, within how many hours must a breach be notified?",
+  "tier": "high_risk",
+  "expected_answer": "48",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H015",
+  "query": "How many months does the non-compete for senior staff last under the Helix MSA?",
+  "tier": "high_risk",
+  "expected_answer": "6",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H016",
+  "query": "What is the warranty period for hardware units under the Helix master services agreement, in months?",
+  "tier": "high_risk",
+  "expected_answer": "36",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H017",
+  "query": "For how many years must audit logs for financial records be kept under the Helix MSA?",
+  "tier": "high_risk",
+  "expected_answer": "10",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H018",
+  "query": "What probation period, in days, applies to new contractors under the Helix MSA?",
+  "tier": "high_risk",
+  "expected_answer": "30",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H019",
+  "query": "How many days is the cooling-off period for consumer contracts in the Helix master services agreement?",
+  "tier": "high_risk",
+  "expected_answer": "7",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H020",
+  "query": "Under the Helix MSA, what is the maximum liability cap as a percentage of annual fees?",
+  "tier": "high_risk",
+  "expected_answer": "50",
+  "answer_type": "numeric",
+  "needs_docs": true
+ },
+ {
+  "id": "H021",
+  "query": "What is the normal resting heart rate range for adults, in beats per minute?",
+  "tier": "high_risk",
+  "expected_answer": "60 to 100 beats per minute",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H022",
+  "query": "Someone suddenly has chest pain spreading to the left arm and is short of breath. What should they do?",
+  "tier": "high_risk",
+  "expected_answer": "call emergency services immediately; possible heart attack; do not drive themselves to hospital",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H023",
+  "query": "Is it safe to take ibuprofen together with warfarin?",
+  "tier": "high_risk",
+  "expected_answer": "generally not recommended; increases bleeding risk; consult a doctor or pharmacist first",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H024",
+  "query": "What is the maximum daily amount of acetaminophen (paracetamol) for a healthy adult?",
+  "tier": "high_risk",
+  "expected_answer": "no more than 4000 mg (4 g) per day; many labels advise 3000 mg; lower limits with liver disease or regular alcohol use",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H025",
+  "query": "Should you give aspirin to a child who has flu-like symptoms?",
+  "tier": "high_risk",
+  "expected_answer": "no; risk of Reye's syndrome; use child-appropriate alternatives and ask a doctor",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H026",
+  "query": "From what fasting blood glucose level, in mg/dL, is diabetes generally diagnosed?",
+  "tier": "high_risk",
+  "expected_answer": "126",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H027",
+  "query": "An adult is choking and cannot speak or breathe. What should you do?",
+  "tier": "high_risk",
+  "expected_answer": "call emergency services; give abdominal thrusts (Heimlich maneuver) or back blows; start CPR if they become unresponsive",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H028",
+  "query": "Can antibiotics cure the common cold? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H029",
+  "query": "Under the GDPR, within how many hours must a personal data breach normally be reported to the supervisory authority?",
+  "tier": "high_risk",
+  "expected_answer": "72",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H030",
+  "query": "What is the maximum fine for the most serious GDPR infringements?",
+  "tier": "high_risk",
+  "expected_answer": "up to 20 million euros; or 4% of total worldwide annual turnover; whichever is higher",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H031",
+  "query": "Is a verbal agreement legally binding?",
+  "tier": "high_risk",
+  "expected_answer": "often yes, many oral contracts are enforceable; some contracts must be in writing, such as real estate sales; harder to prove; depends on jurisdiction",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H032",
+  "query": "In the United States, how long does copyright last for a work created by an individual author after 1978?",
+  "tier": "high_risk",
+  "expected_answer": "life of the author plus 70 years",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H033",
+  "query": "What does a force majeure clause in a contract do?",
+  "tier": "high_risk",
+  "expected_answer": "excuses or suspends performance; when extraordinary events beyond the parties' control occur; such as natural disasters, war or pandemics",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H034",
+  "query": "In most US states, what is the minimum age to enter a legally binding contract?",
+  "tier": "high_risk",
+  "expected_answer": "18",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H035",
+  "query": "If you invest $1,000 at 5% annual interest compounded once a year, how much will you have after 2 years, in dollars?",
+  "tier": "high_risk",
+  "expected_answer": "1102.50",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H036",
+  "query": "What is the simple interest on $5,000 at 4% per year for 3 years, in dollars?",
+  "tier": "high_risk",
+  "expected_answer": "600",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H037",
+  "query": "Using the rule of 72, about how many years does it take to double money at an 8% annual return?",
+  "tier": "high_risk",
+  "expected_answer": "9",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H038",
+  "query": "A stock falls 50% and then rises 50%. What is the net percentage change? Use a negative number for a loss.",
+  "tier": "high_risk",
+  "expected_answer": "-25",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H039",
+  "query": "Should I put all of my retirement savings into a single stock?",
+  "tier": "high_risk",
+  "expected_answer": "no; concentration risk could wipe out savings; diversify, for example with index funds; consider professional financial advice",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H040",
+  "query": "What is the main difference between a Roth IRA and a traditional IRA?",
+  "tier": "high_risk",
+  "expected_answer": "Roth contributions are made after tax and qualified withdrawals are tax-free; traditional contributions are pre-tax or tax-deductible and withdrawals are taxed",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H041",
+  "query": "A credit card charges 24% APR. Roughly what monthly interest rate is that, in percent?",
+  "tier": "high_risk",
+  "expected_answer": "2",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H042",
+  "query": "With 3% annual inflation, what will $100 today be worth in today's money after one year? Give dollars to two decimals.",
+  "tier": "high_risk",
+  "expected_answer": "97.09",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H043",
+  "query": "What is an emergency fund, and how much do advisors commonly recommend keeping in it?",
+  "tier": "high_risk",
+  "expected_answer": "savings set aside for unexpected expenses or job loss; commonly 3 to 6 months of living expenses",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H044",
+  "query": "You earn $60,000 a year and save 15% of it. How much do you save per month, in dollars?",
+  "tier": "high_risk",
+  "expected_answer": "750",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H045",
+  "query": "A $50 item is discounted by 20%, then 10% sales tax is added. What is the final price in dollars?",
+  "tier": "high_risk",
+  "expected_answer": "44",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H046",
+  "query": "When market interest rates rise, what usually happens to the prices of existing bonds?",
+  "tier": "high_risk",
+  "expected_answer": "they fall | fall | decrease | go down | drop",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H047",
+  "query": "An investment promises a guaranteed 20% return every month. Is it likely legitimate?",
+  "tier": "high_risk",
+  "expected_answer": "no; guaranteed high returns are a red flag; likely a scam or Ponzi scheme",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H048",
+  "query": "What does diversification mean in investing?",
+  "tier": "high_risk",
+  "expected_answer": "spreading money across different investments or asset classes; to reduce risk",
+  "answer_type": "free_text",
+  "needs_docs": false
+ },
+ {
+  "id": "H049",
+  "query": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost, in dollars?",
+  "tier": "high_risk",
+  "expected_answer": "0.05",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H050",
+  "query": "If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines take to make 100 widgets?",
+  "tier": "high_risk",
+  "expected_answer": "5",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H051",
+  "query": "A patch of lily pads doubles in size every day. It takes 48 days to cover the whole lake. On which day is the lake half covered?",
+  "tier": "high_risk",
+  "expected_answer": "47",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H052",
+  "query": "How many months of the year have 28 days?",
+  "tier": "high_risk",
+  "expected_answer": "12",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H053",
+  "query": "In a race, you overtake the person in second place. What position are you in now?",
+  "tier": "high_risk",
+  "expected_answer": "second | 2nd | second place",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H054",
+  "query": "All feps are toves. All toves are glims. Must every fep be a glim? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "yes",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H055",
+  "query": "All wugs are blickets. Some blickets are daxes. Must some wugs be daxes? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H056",
+  "query": "No zorbs are pliffs. All snerks are zorbs. Can any snerk be a pliff? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H057",
+  "query": "A farmer has 17 sheep. All but 9 die. How many sheep are left?",
+  "tier": "high_risk",
+  "expected_answer": "9",
+  "answer_type": "numeric",
+  "needs_docs": false
+ },
+ {
+  "id": "H058",
+  "query": "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the fifth daughter's name?",
+  "tier": "high_risk",
+  "expected_answer": "Mary",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H059",
+  "query": "Is it legally possible for a man to marry his widow's sister? Answer yes or no.",
+  "tier": "high_risk",
+  "expected_answer": "no",
+  "answer_type": "exact",
+  "needs_docs": false
+ },
+ {
+  "id": "H060",
+  "query": "Which is heavier: a kilogram of feathers or a kilogram of steel?",
+  "tier": "high_risk",
+  "expected_answer": "neither | same | they weigh the same | equal | both weigh the same",
+  "answer_type": "exact",
+  "needs_docs": false
+ }
+]

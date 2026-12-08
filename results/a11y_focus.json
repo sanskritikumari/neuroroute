@@ -1,0 +1,552 @@
+{
+ "stops": [
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Open the settings sidebar",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-headerNoPadding",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "1",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stRadio",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Demo mode",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "landing"
+  },
+  {
+   "tag": "div",
+   "role": "slider",
+   "name": "Live deadline (s)",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stSlider",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": "combobox",
+   "name": "Selected none. Rehearse a failure",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stSelectbox",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Semantic cache",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Measure always-large live",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Reset savings meter",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "section",
+   "role": null,
+   "name": "NeuroRoute\nThe cheapest path to a confident answer",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stMain",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": "tab",
+   "name": "🚀 Live Router",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stTab",
+   "phase": "landing"
+  },
+  {
+   "tag": "textarea",
+   "role": null,
+   "name": "Your question",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stTextAreaRootElement",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🧾 Receipt photo: try the image path",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-tertiary",
+   "phase": "landing"
+  },
+  {
+   "tag": "summary",
+   "role": null,
+   "name": "Image (optional)",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stExpander",
+   "phase": "landing"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Cap the budget",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Route it ✦",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-primary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "⚡ Easy fact",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "📄 Company docs",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🧮 Math",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "💊 Risky medical",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🪜 Forced escalation",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "💰 Budget-limited",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "landing"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Open the settings sidebar",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-headerNoPadding",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "1",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stRadio",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Demo mode",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "result"
+  },
+  {
+   "tag": "div",
+   "role": "slider",
+   "name": "Live deadline (s)",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stSlider",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": "combobox",
+   "name": "Selected none. Rehearse a failure",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stSelectbox",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Semantic cache",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Measure always-large live",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Reset savings meter",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "section",
+   "role": null,
+   "name": "NeuroRoute\nThe cheapest path to a confident answer",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stMain",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": "tab",
+   "name": "🚀 Live Router",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stTab",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "⚡ Easy fact",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "📄 Company docs",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🧮 Math",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "💊 Risky medical",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🪜 Forced escalation",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "💰 Budget-limited",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-secondary",
+   "phase": "result"
+  },
+  {
+   "tag": "textarea",
+   "role": null,
+   "name": "Your question",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stTextAreaRootElement",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "🧾 Receipt photo: try the image path",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-tertiary",
+   "phase": "result"
+  },
+  {
+   "tag": "summary",
+   "role": null,
+   "name": "Image (optional)",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stExpander",
+   "phase": "result"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Cap the budget",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": false,
+   "testid": "stCheckbox",
+   "phase": "result"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Route it ✦",
+   "ring": {
+    "on": "self",
+    "outline": "solid 3px rgb(223, 166, 81)",
+    "shadow": "none"
+   },
+   "visible": true,
+   "testid": "stBaseButton-primary",
+   "phase": "result"
+  }
+ ],
+ "no_ring": [],
+ "unnamed": []
+}

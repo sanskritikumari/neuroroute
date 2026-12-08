@@ -1,0 +1,45 @@
+{
+ "mode": "mock",
+ "simulated": true,
+ "source": "dev split runs",
+ "n_runs": 72,
+ "created": "2026-12-07 01:00",
+ "tiers": {
+  "small": {
+   "first": {
+    "cost_usd": 4.267e-05,
+    "latency_ms": 204.0,
+    "n": 58
+   },
+   "first@low": {
+    "cost_usd": 4.267e-05,
+    "latency_ms": 204.0,
+    "n": 58
+   }
+  },
+  "rag_medium": {
+   "escalation": {
+    "cost_usd": 0.00017175,
+    "latency_ms": 699.9,
+    "n": 32
+   },
+   "escalation@low": {
+    "cost_usd": 0.00017175,
+    "latency_ms": 699.9,
+    "n": 32
+   }
+  },
+  "multi_verify": {
+   "first": {
+    "cost_usd": 0.0051144,
+    "latency_ms": 3256.6,
+    "n": 14
+   },
+   "first@high": {
+    "cost_usd": 0.0051144,
+    "latency_ms": 3256.6,
+    "n": 14
+   }
+  }
+ }
+}

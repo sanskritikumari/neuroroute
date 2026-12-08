@@ -1,0 +1,27 @@
+# keep secrets, local state and bulky regenerated files out of the image
+.env
+.env.*
+!.env.example
+.git
+.github
+.venv
+venv
+env
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+cache
+logs
+results/benchmark
+results/cache
+results/optimizer_*
+data/chroma
+data/thresholds.json
+*.zip
+*.log
+Dockerfile
+docker-compose.yml
+.dockerignore
+eval/public/raw
