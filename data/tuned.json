@@ -3,7 +3,7 @@
  "n_dev": 72,
  "mode": "mock",
  "simulated": true,
- "created": "2026-12-07 00:10",
+ "created": "2026-12-08 19:52",
  "objective": {
   "cost_target": 0.5,
   "penalty": 1.0
@@ -28,9 +28,9 @@
  },
  "dev_metrics": {
   "accuracy": 0.8333333333333334,
-  "avg_cost_usd": 0.0011572190277777778,
-  "avg_latency_ms": 1297.4712499999998,
-  "escalation_rate": 0.4444444444444444
+  "avg_cost_usd": 0.0011932741666666668,
+  "avg_latency_ms": 1335.435138888889,
+  "escalation_rate": 0.4305555555555556
  },
  "dev_always_large": {
   "accuracy": 0.6388888888888888,

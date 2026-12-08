@@ -62,13 +62,13 @@ Over 30 streams of 2,000 queries (drawn from 360 questions), reward = correct �
 |---|---|---|
 | best fixed rung (hindsight) | 287.3 | 0.145 |
 | learned router (offline) | 304.2 | 0.156 |
-| LinUCB | 318.3 | 0.153 |
-| Thompson sampling | 335.0 | 0.158 |
+| LinUCB | 318.4 | 0.154 |
+| Thompson sampling | 332.1 | 0.156 |
 | ε-greedy (no context) | 340.2 | 0.162 |
 | random | 442.2 | 0.220 |
 | rule-based router | 557.9 | 0.276 |
 
-The best learning policy, **LinUCB**, settles at 0.153 regret per query, above the best fixed rung chosen with hindsight (0.145). In this simulator the context explains little beyond what one good fixed rung already gets right, so learning where to start has little to add; whether it helps on real traffic is what a live run would show. The rule-based router's line counts only its first rung: it starts cheap on purpose and relies on escalation, which this replay does not score.
+The best learning policy, **LinUCB**, settles at 0.154 regret per query, above the best fixed rung chosen with hindsight (0.145). In this simulator the context explains little beyond what one good fixed rung already gets right, so learning where to start has little to add; whether it helps on real traffic is what a live run would show. The rule-based router's line counts only its first rung: it starts cheap on purpose and relies on escalation, which this replay does not score.
 
 > ⚠️ **SIMULATED** outcomes (mock models).
 <!-- bandit:end -->

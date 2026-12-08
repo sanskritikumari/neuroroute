@@ -5,8 +5,8 @@
  "streams": 30,
  "mu": 0.2,
  "final_regret": {
-  "LinUCB": 318.33,
-  "Thompson sampling": 334.96,
+  "LinUCB": 318.36,
+  "Thompson sampling": 332.15,
   "\u03b5-greedy (no context)": 340.19,
   "random": 442.19,
   "rule-based router": 557.87,
@@ -14,8 +14,8 @@
   "best fixed rung (hindsight)": 287.32
  },
  "regret_per_query_last_quarter": {
-  "LinUCB": 0.1533,
-  "Thompson sampling": 0.1583,
+  "LinUCB": 0.1539,
+  "Thompson sampling": 0.1559,
   "\u03b5-greedy (no context)": 0.1616,
   "random": 0.2199,
   "rule-based router": 0.2758,

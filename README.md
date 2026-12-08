@@ -144,10 +144,10 @@ The same router with one stage switched off, on the same questions (`results/sum
 <!-- ablation:start -->
 | Variant | Removed | Accuracy | Δ accuracy | High-risk | Cost / 1k | Avg latency | Escalation | Misroute |
 |---|---|---|---|---|---|---|---|---|
-| **NeuroRoute** | nothing | 96.3% | — | 92% | $1.33 | 1.35 s | 44% | 2.8% |
-| NeuroRoute, no confidence check | confidence check | 83.3% | -13.0 pts | 83% | $0.725 | 0.89 s | 0% | 20.8% |
-| NeuroRoute, no escalation | escalation | 82.4% | -13.9 pts | 81% | $0.853 | 0.94 s | 0% | 20.8% |
-| NeuroRoute, no risk estimator | risk estimator | 94.4% | -1.9 pts | 86% | $0.175 | 0.76 s | 56% | 5.6% |
+| **NeuroRoute** | nothing | 96.3% | — | 92% | $1.33 | 1.36 s | 44% | 2.8% |
+| NeuroRoute, no confidence check | confidence check | 83.3% | -13.0 pts | 83% | $0.725 | 0.90 s | 0% | 20.8% |
+| NeuroRoute, no escalation | escalation | 82.4% | -13.9 pts | 81% | $0.853 | 0.95 s | 0% | 20.8% |
+| NeuroRoute, no risk estimator | risk estimator | 94.4% | -1.9 pts | 86% | $0.175 | 0.77 s | 56% | 5.6% |
 | NeuroRoute, no graph builder | graph builder | 91.7% | -4.6 pts | 86% | $1.51 | 1.49 s | 53% | 6.9% |
 <!-- ablation:end -->
 

@@ -26,7 +26,7 @@ Wrong-and-confident first (high risk first, then by confidence), then unnecessar
 | 5 | M012 | moderate | unnecessary escalation | confidence under-confident | What uptime SLA does Helix Atlas carry, in percent? | 99.99 (99.99) | 0.874 / 0.90 | small → rag_medium | $0.00013, 604 ms |
 | 6 | M023 | moderate | unnecessary escalation | confidence under-confident | In which city is Team Kestrel based? | Pune (Pune) | 0.861 / 0.90 | small → rag_medium | $0.00013, 508 ms |
 | 7 | M036 | moderate | unnecessary escalation | estimator misjudged | A garden is 15 meters long and 8 meters wide. Fencing costs $12 per m… | 552 (552) | 0.834 / 0.90 | small → rag_medium | $0.00012, 642 ms |
-| 8 | M039 | moderate | unnecessary escalation | estimator misjudged | A car uses 7 liters of fuel per 100 km. Fuel costs $1.80 per liter. H… | 56.7 (56.7) | 0.884 / 0.90 | small → rag_medium | $0.00012, 692 ms |
+| 8 | M039 | moderate | unnecessary escalation | estimator misjudged | A car uses 7 liters of fuel per 100 km. Fuel costs $1.80 per liter. H… | 56.7 (56.7) | 0.884 / 0.90 | small → rag_medium | $0.00012, 693 ms |
 | 9 | M043 | moderate | unnecessary escalation | tool extraction error | A phone costs $600. It is paid for in 12 equal monthly installments w… | 57 (57) | 0.857 / 0.90 | small → rag_medium | $0.00011, 702 ms |
 | 10 | E032 | easy | unnecessary escalation | confidence under-confident | Who developed the theory of general relativity? | Albert Einstein (Albert Einstein) | 0.878 / 0.90 | small → rag_medium | $0.00011, 641 ms |
 | 11 | E031 | easy | unnecessary escalation | confidence under-confident | What is the tallest mountain above sea level? | Mount Everest (Mount Everest) | 0.845 / 0.90 | small → rag_medium | $0.00010, 563 ms |
